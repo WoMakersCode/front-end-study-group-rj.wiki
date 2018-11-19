@@ -1,0 +1,39 @@
+Aqui são apresentados apenas cursos gratuitos, de modo que qualquer pessoa pode acessá-los. 
+==HTML e CSS==
+* RBtech: [https://www.youtube.com/watch?v=iZ1ucWosOww&list=PLInBAd9OZCzydDFvm06EgbPXYylGVcyIL HTML e CSS para iniciantes] (português)
+
+Materiais sobre [[HTML]] e [[CSS]]
+
+==HTML, CSS e JavaScript==
+* Curso em vídeo: [https://www.cursoemvideo.com/course/curso-de-html5 Curso de HTML5] (português)
+
+Materiais sobre [[HTML]], [[CSS]] e [[JavaScript]]
+
+==HTML, CSS, JavaScript, Design Responsivo, Acessibilidade, entre outros==
+* [https://www.freecodecamp.org Free Code Camp] (inglês)
+
+Materiais sobre [[HTML]], [[CSS]], [[JavaScript]], [[Design Responsivo]] e [[Acessibilidade]]
+
+==CSS==
+* The Net Ninja: [https://www.youtube.com/watch?v=I9XRrlOOazo&list=PLzi8dDyr-I0moXyNFEl-vW3LsBuGpjWhq CSS Tutorial For Beginners] (inglês)
+
+Materiais sobre [[CSS]]
+
+==JavaScript==
+* The Net Ninja: [https://www.youtube.com/playlist?list=PL4cUxeGkcC9i9Ae2D9Ee1RvylH38dKuET JavaScript Tutorials for Beginners] (inglês)
+* RBtech: [https://www.youtube.com/watch?v=ipHuSfOYhwA&list=PLInBAd9OZCzxl38aAYdyoMHVg0xCgxrRx Javascript Essencial] (português)
+* Egghead: [https://egghead.io/browse/languages/javascript JavaScript] (inglês)
+* Loiane training: [https://loiane.training/course/angular/ Angular] (português)
+
+Materiais sobre [[JavaScript]]
+
+==Design Responsivo==
+* Udacity: [https://br.udacity.com/course/responsive-web-design-fundamentals--ud893 Fundamentos do Design Responsivo para a Web by Google] (inglês / lengenda em português)
+* Node Studio Treinamentos: [https://www.youtube.com/playlist?list=PLwXQLZ3FdTVFi6oHo_K4IYDcwCU5-f1x5 Design Responsivo] (português)
+
+Materiais sobre [[Design Responsivo]]
+
+==Acessibilidade Web==
+* Governo Federal: [http://emag.governoeletronico.gov.br/cursodesenvolvedor/introducao/acessibilidade-na-web-definicao.html eMAG / Desenvolvedor] (português)
+
+Materiais sobre [[Acessibilidade]]
