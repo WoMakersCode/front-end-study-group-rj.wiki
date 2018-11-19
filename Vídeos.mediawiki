@@ -1,0 +1,28 @@
+Aqui são listados alguns vídeos relacionados à front-end.
+
+==HTML==
+* GeekyBrackets: [https://www.youtube.com/watch?v=PY2RLgTmiZY Learn HTML5 in 15 minutes!] (inglês)
+
+Outros materiais sobre [[HTML]]
+
+==CSS==
+* Derek Banas: [https://www.youtube.com/watch?v=CUxH_rWSI1k CSS3 Tutorial] (inglês)
+
+Outros materiais sobre [[CSS]]
+
+==JavaScript==
+* Programming with Mosh: [https://www.youtube.com/watch?v=W6NZfCO5SIk JavaScript Tutorial for Beginners] (inglês)
+
+Outros materiais sobre [[JavaScript]]
+
+==Design Responsivo==
+* UpInside: [https://www.youtube.com/watch?v=mcPQEOJKJA4 Transformando Layout Fixo em Fluído] (português)
+* Alura Cursos Online [https://www.youtube.com/watch?v=PyY4hvpbB2Q Conversando sobre Web design responsivo e front-end] (português)
+
+Outros materiais sobre [[Design Responsivo]]
+
+==Acessibilidade Web==
+* Alura Cursos Online: [https://www.youtube.com/watch?v=vrLx1yJjsXU Acessibilidade na Web - Alura Live#47] (português)
+* Front In Vale: [https://www.youtube.com/watch?v=Uhb8SmAfiNg FrontinVale 2016 - 10 Dicas de Acessibilidade Web para você nunca mais esquecer por Talita Pagani] (português)
+
+Outros materiais sobre [[Acessibilidade]]
