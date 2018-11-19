@@ -2,7 +2,7 @@ Bem vinda à Wiki do Front-end Study Group RJ!
 
 Aqui você vai encontrar um compilado de materiais, que visa dar o embasamento teórico necessário para resolução dos desafios propostos pelo Front-end Study Group RJ. Ele pode ser usado tanto no processo de ensino-aprendizagem, quanto como material de consulta. 
 
-No entanto, não se restrinja apenas a isto, pois a jornada do conhecimento é longa e plural, sendo fundamental a pesquisa e a troca de saberes. Então, não hesite em buscar ajuda as suas colegas e mentoras. Cabe destacar que a Wiki é colaborativo, portanto, sugestões, contribuições e correções são sempre bem vindas.
+No entanto, não se restrinja apenas a isto, pois a jornada do conhecimento é longa e plural, sendo fundamental a pesquisa e a troca de saberes. Então, não hesite em buscar ajuda as suas colegas e mentoras. Cabe destacar que a Wiki é colaborativa, portanto, sugestões, contribuições e correções são sempre bem vindas.
 
 Seguem as páginas dos principais temas abordados:
 * [[HTML]]
