@@ -1,8 +1,8 @@
 JavaScript é uma linguagem de programação que permite o desenvolvimento de páginas web dinâmicas e interativas.
 
 Materiais de referência sobre JavaScript podem ser encontrados nas páginas abaixo:
-* [[Manuais]]
-* [[Cursos]]
-* [[Artigos]]
-* [[Vídeos]]
-* [[Podcast]]
+* [[Manuais#JavaScript | Manuais]]
+* [[Cursos#HTML_CSS_e_JavaScript | Cursos]]
+* [[Artigos#javascript | Artigos]]
+* [[Vídeos#javascript | Vídeos]]
+* [[Podcasts#javascript | Podcasts]]
