@@ -1,0 +1,48 @@
+Aqui são listados links para materiais de referência como documentações, guias, tutoriais, entre outros. 
+
+==HTML==
+* MDN Web Docs: [https://developer.mozilla.org/pt-BR/docs/Web/HTML HTML] (português)
+* W3C Schools: [https://www.w3schools.com/html HTML5 Tutorial] (inglês)
+* Escola W3: [http://www.escolaw3.com/tutoriais/html HTML Tutorial] (português)
+
+Outros tipos de materiais sobre [[HTML]]
+
+==CSS==
+* MDN Web Docs: MDN: [https://developer.mozilla.org/pt-BR/docs/Web/CSS CSS] (português)
+* W3C Schools: [https://www.w3schools.com/css CSS Tutorial] (inglês)
+* Escola W3: [http://www.escolaw3.com/tutoriais/css Tutorial CSS] (português)
+* Maujor: [https://www.maujor.com Site sobre CSS e Padrões Web] (português)
+* Framework / Pré-processadores
+** Bootstrap: [https://getbootstrap.com.br/docs Documentação do Bootstrap] (português)
+** Sass: [https://sass-guidelin.es/pt/ Sass Guidelines] (português)
+** Less: [http://lesscss.org/#overview Less Documentation] (inglês)
+
+Outros tipos de materiais sobre [[CSS]]
+
+==JavaScript==
+* MDN Web Docs: [https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide Guia JavaScript] (português)
+* W3C Schools: [https://www.w3schools.com/js JavaScript Tutorial] (inglês)
+* ECMA International: [https://www.ecma-international.org/ecma-262/9.0 ECMAScript® 2018 Language Specification] (inglês)
+* Frameworks / bibliotecas:
+** Angular: [https://angular.io/docs Angular Docs] (inglês)
+** React: [https://reactjs.org/docs React Docs] (inglês)
+** Vue: [https://vuejs.org/v2/guide Vue.js Guide] (inglês)
+
+Outros tipos de materiais sobre [[JavaScript]].
+
+==Design Responsivo==
+* W3C Schools: [https://www.w3schools.com/html/html_responsive.asp HTML Responsive Web Design] (inglês)
+
+Outros tipos de materiais sobre [[Design Responsivo]]
+
+==Acessibilidade==
+* Governo Federal: [http://emag.governoeletronico.gov.br/ eMAG - Modelo de Acessibilidade em Governo Eletrônico] (português)
+* W3C Brasil: [http://www.w3c.br/pub/Materiais/PublicacoesW3C/cartilha-w3cbr-acessibilidade-web-fasciculo-I.html Cartilha de Acessibilidade na Web] (português)
+* W3C: 
+** [https://www.w3.org/WAI/fundamentals/accessibility-intro/ Introduction to Web Accessibility] (inglês)
+** [https://www.w3.org/WAI/tips/developing/  Tips for Getting Started Developing for Web Accessibility] (inglês)
+** [https://www.w3.org/WAI/WCAG21/quickref/ How to Meet WCAG 2 (Quick Reference)] (inglês)
+** [https://www.w3.org/TR/WCAG21/ Web Content Accessibility Guidelines (WCAG) 2.1] (inglês)
+* W3C Schools: [https://www.w3schools.com/html/html_accessibility.asp HTML Accessibility] (inglês)
+
+Outros tipos de materiais sobre [[Acessibilidade]]
