@@ -32,7 +32,7 @@ Princípios básicos do Web design responsivo] (português)
 
 Outros tipos de materiais sobre [[Design Responsivo]]
 
-==Acessibilidade Web==
+==Acessibilidade==
 * Medium: [https://medium.com/search?q=acessibilidade%20web Artigos sobre Acessibilidade] (português)
 * Tableless: [https://tableless.com.br/categories/acessibilidade/ Artigos sobre Acessibilidade] (português)
 
