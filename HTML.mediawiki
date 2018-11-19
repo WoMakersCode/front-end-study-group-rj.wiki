@@ -1,7 +1,7 @@
 HTML (Hypertext Markup Language) é uma linguagem de marcação de texto usada para descrever a estrutura de páginas web.
 
 Materiais de referência sobre HTML podem ser encontrados nas páginas abaixo:
-* [[Manuais]]
-* [[Cursos]]
-* [[Artigos]]
-* [[Vídeos]]
+* [[Manuais#HTML | Manuais]]
+* [[Cursos#HTML_e_CSS | Cursos]]
+* [[Artigos#HTML| Artigos]]
+* [[Vídeos#HTML | Vídeos]]
