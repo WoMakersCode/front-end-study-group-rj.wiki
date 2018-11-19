@@ -33,7 +33,7 @@ Materiais sobre [[JavaScript]]
 
 Materiais sobre [[Design Responsivo]]
 
-==Acessibilidade Web==
+==Acessibilidade==
 * Governo Federal: [http://emag.governoeletronico.gov.br/cursodesenvolvedor/introducao/acessibilidade-na-web-definicao.html eMAG / Desenvolvedor] (português)
 
 Materiais sobre [[Acessibilidade]]
