@@ -1,0 +1,44 @@
+Aqui são listados alguns portais de publicação de artigos, bem como, artigos específicos.
+
+==HTML==
+* iMasters: [https://imasters.com.br/html Artigos sobre HTML] (português)
+* Medium: [https://medium.com/tag/html Artigos sobre HTML] (português / inglês)
+* Tableless: [https://tableless.com.br/categories/html Artigos sobre HTML] (português)
+
+Outros tipos de materiais sobre [[HTML]]
+
+==CSS==
+* iMasters: [https://imasters.com.br/css Artigos sobre CSS] (português)
+* Medium: [https://medium.com/tag/css Artigos sobre CSS] (português / inglês)
+* Tableless: [https://tableless.com.br/categories/css Artigos sobre CSS] (português)
+
+Outros tipos de materiais sobre [[CSS]]
+
+==JavaScript==
+* iMasters: [https://imasters.com.br/javascript Artigos sobre JavaScript] (português)
+* Medium: [https://medium.com/tag/javascript Artigos sobre JavaScript] (português / inglês)
+* Tableless: [https://tableless.com.br/categories/javascript Artigos sobre JavaScript] (português)
+
+Outros tipos de materiais sobre [[JavaScript]]
+
+==Design Responsivo==
+* A List Apart: [https://alistapart.com/article/responsive-web-design Responsive Web Design] (inglês)
+* iMasters: [ https://imasters.com.br/design-responsivo Artigos sobre Design Responsivo] (português)
+* Medium: [https://medium.com/search?q=responsivo Artigos sobre Design Responsivo] (português)
+** [https://medium.com/@fnandaleite/entendendo-as-diferen%C3%A7as-entre-design-responsivo-adaptativo-e-mobile-first-ea3c61fc9181 Entendendo as diferenças entre design responsivo, adaptativo e mobile-first] (português)
+* Google Developers: [https://developers.google.com/web/fundamentals/design-and-ux/responsive/ 
+Princípios básicos do Web design responsivo] (português)
+* Marketing de Conteúdo: [https://marketingdeconteudo.com/web-design-responsivo/ 9 princípios básicos do web design responsivo] (português)
+
+Outros tipos de materiais sobre [[Design Responsivo]]
+
+==Acessibilidade Web==
+* Medium: [https://medium.com/search?q=acessibilidade%20web Artigos sobre Acessibilidade] (português)
+* Tableless: [https://tableless.com.br/categories/acessibilidade/ Artigos sobre Acessibilidade] (português)
+
+Outros tipos de materiais sobre [[Acessibilidade]]
+
+==Front-end==
+* Medium: [https://medium.com/search?q=front-end Artigos sobre Front-end] (português / inglês)
+** [https://medium.com/@a.cosmos/alguns-guias-de-estudo-front-end-especialmente-para-principiantes-bfa480aca526 Alguns guias de estudo Front-End (especialmente para principiantes!)] (português)
+** [https://medium.com/@tarcilas/um-estudo-inicial-sobre-fronte-end-5be087efe8fb Um Estudo Inicial Sobre Front-End] (português)
