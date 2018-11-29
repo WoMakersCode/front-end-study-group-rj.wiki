@@ -5,7 +5,7 @@ Aqui são listados alguns portais de publicação de artigos, bem como, artigos 
 * Medium: [https://medium.com/tag/html Artigos sobre HTML] (português / inglês)
 * Tableless: [https://tableless.com.br/categories/html Artigos sobre HTML] (português)
 
-Outros tipos de materiais sobre [[HTML]]
+Outros materiais sobre [[HTML]]
 
 ==CSS==
 * iMasters: [https://imasters.com.br/css Artigos sobre CSS] (português)
@@ -19,7 +19,7 @@ Outros tipos de materiais sobre [[CSS]]
 * Medium: [https://medium.com/tag/javascript Artigos sobre JavaScript] (português / inglês)
 * Tableless: [https://tableless.com.br/categories/javascript Artigos sobre JavaScript] (português)
 
-Outros tipos de materiais sobre [[JavaScript]]
+Outros materiais sobre [[JavaScript]]
 
 ==Design Responsivo==
 * A List Apart: [https://alistapart.com/article/responsive-web-design Responsive Web Design] (inglês)
@@ -30,17 +30,19 @@ Outros tipos de materiais sobre [[JavaScript]]
 Princípios básicos do Web design responsivo] (português)
 * Marketing de Conteúdo: [https://marketingdeconteudo.com/web-design-responsivo/ 9 princípios básicos do web design responsivo] (português)
 
-Outros tipos de materiais sobre [[Design Responsivo]]
+Outros materiais sobre [[Design Responsivo]]
 
 ==Acessibilidade==
 * Medium: [https://medium.com/search?q=acessibilidade%20web Artigos sobre Acessibilidade] (português)
 * Tableless: [https://tableless.com.br/categories/acessibilidade/ Artigos sobre Acessibilidade] (português)
 
-Outros tipos de materiais sobre [[Acessibilidade]]
+Outros materiais sobre [[Acessibilidade]]
 
 ==Git==
 * Medium: [https://medium.com/search?q=git Artigos sobre Git] (português / inglês)
 * Tableless: [https://tableless.com.br/categories/git/ Artigos sobre Git] (português)
+
+Outros materiais sobre [[Git]]
 
 ==Front-end==
 * Medium: [https://medium.com/search?q=front-end Artigos sobre Front-end] (português / inglês)
