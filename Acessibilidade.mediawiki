@@ -1,8 +1,9 @@
 Acessibilidade na web consiste em pessoas com deficiência poderem perceber, entender, navegar, interagir e contribuir para a web.
 
 Materiais de referência sobre acessibilidade web podem ser encontrados nas páginas abaixo:
-* [[Manuais#acessibilidade | Manuais]]
+* [[Manuais#Acessibilidade | Manuais]]
 * [[Cursos#Acessibilidade | Cursos]]
-* [[Artigos#acessibilidade | Artigos]]
+* [[Artigos#Acessibilidade | Artigos]]
 * [[Vídeos#Acessibilidade | Vídeos]]
-* [[Podcasts#acessibilidade | Podcasts]]
+* [[Podcasts#Acessibilidade | Podcasts]]
+* [[Ferramentas#Acessibilidade | Ferramentas]]
