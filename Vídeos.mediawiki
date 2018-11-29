@@ -26,3 +26,10 @@ Outros materiais sobre [[Design Responsivo]]
 * Front In Vale: [https://www.youtube.com/watch?v=Uhb8SmAfiNg FrontinVale 2016 - 10 Dicas de Acessibilidade Web para você nunca mais esquecer por Talita Pagani] (português)
 
 Outros materiais sobre [[Acessibilidade]]
+
+==Git==
+* Loiane Groner: [https://www.youtube.com/watch?v=UMhskLXJuq4 Git e Github para iniciantes] (português)
+* Mateus Fernandes: [https://www.youtube.com/watch?v=QSfHNEiBd2k Git #1 - Instalando no Windows] (português)
+* Joao Ronaldo Cunha: [https://www.youtube.com/watch?v=QJWP4z3FHhM Visual Studio Code e Integração com Git] (português)
+
+Outros materiais sobre [[Git]]
