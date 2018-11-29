@@ -38,6 +38,10 @@ Outros tipos de materiais sobre [[Design Responsivo]]
 
 Outros tipos de materiais sobre [[Acessibilidade]]
 
+==Git==
+* Medium: [https://medium.com/search?q=git Artigos sobre Git] (português / inglês)
+* Tableless: [https://tableless.com.br/categories/git/ Artigos sobre Git] (português)
+
 ==Front-end==
 * Medium: [https://medium.com/search?q=front-end Artigos sobre Front-end] (português / inglês)
 ** [https://medium.com/@a.cosmos/alguns-guias-de-estudo-front-end-especialmente-para-principiantes-bfa480aca526 Alguns guias de estudo Front-End (especialmente para principiantes!)] (português)
