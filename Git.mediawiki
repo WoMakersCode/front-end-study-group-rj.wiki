@@ -1,0 +1,7 @@
+O Git é um sistema de controle de versões, já o GitHub é uma plataforma web que usa o Git.
+
+Materiais de referência sobre HTML podem ser encontrados nas páginas abaixo:
+* [[Manuais#Git | Manuais]]
+* [[Cursos#Git | Cursos]]
+* [[Artigos#Git| Artigos]]
+* [[Vídeos#Git | Vídeos]]
