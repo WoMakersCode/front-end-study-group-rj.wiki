@@ -10,3 +10,4 @@ Seguem as páginas dos principais temas abordados:
 * [[JavaScript]]
 * [[Design Responsivo]]
 * [[Acessibilidade]]
+* [[Git]]
