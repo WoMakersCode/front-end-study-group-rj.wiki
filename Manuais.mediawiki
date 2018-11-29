@@ -5,7 +5,7 @@ Aqui são listados links para materiais de referência como documentações, gui
 * W3C Schools: [https://www.w3schools.com/html HTML5 Tutorial] (inglês)
 * Escola W3: [http://www.escolaw3.com/tutoriais/html HTML Tutorial] (português)
 
-Outros tipos de materiais sobre [[HTML]]
+Outros materiais sobre [[HTML]]
 
 ==CSS==
 * MDN Web Docs: MDN: [https://developer.mozilla.org/pt-BR/docs/Web/CSS CSS] (português)
@@ -17,7 +17,7 @@ Outros tipos de materiais sobre [[HTML]]
 ** Sass: [https://sass-guidelin.es/pt/ Sass Guidelines] (português)
 ** Less: [http://lesscss.org/#overview Less Documentation] (inglês)
 
-Outros tipos de materiais sobre [[CSS]]
+Outros materiais sobre [[CSS]]
 
 ==JavaScript==
 * MDN Web Docs: [https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide Guia JavaScript] (português)
@@ -33,7 +33,7 @@ Outros tipos de materiais sobre [[JavaScript]].
 ==Design Responsivo==
 * W3C Schools: [https://www.w3schools.com/html/html_responsive.asp HTML Responsive Web Design] (inglês)
 
-Outros tipos de materiais sobre [[Design Responsivo]]
+Outros materiais sobre [[Design Responsivo]]
 
 ==Acessibilidade==
 * Governo Federal: [http://emag.governoeletronico.gov.br/ eMAG - Modelo de Acessibilidade em Governo Eletrônico] (português)
@@ -45,8 +45,10 @@ Outros tipos de materiais sobre [[Design Responsivo]]
 ** [https://www.w3.org/TR/WCAG21/ Web Content Accessibility Guidelines (WCAG) 2.1] (inglês)
 * W3C Schools: [https://www.w3schools.com/html/html_accessibility.asp HTML Accessibility] (inglês)
 
-Outros tipos de materiais sobre [[Acessibilidade]]
+Outros materiais sobre [[Acessibilidade]]
 
 ==Git==
 * Git: [https://git-scm.com/doc Documentation] (inglês)
 * GitHub: [https://help.github.com/ Help] (inglês)
+
+Outros materiais sobre [[Git]]
