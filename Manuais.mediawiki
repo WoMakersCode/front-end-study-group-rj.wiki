@@ -46,3 +46,7 @@ Outros tipos de materiais sobre [[Design Responsivo]]
 * W3C Schools: [https://www.w3schools.com/html/html_accessibility.asp HTML Accessibility] (inglês)
 
 Outros tipos de materiais sobre [[Acessibilidade]]
+
+==Git==
+* Git: [https://git-scm.com/doc Documentation] (inglês)
+* GitHub: [https://help.github.com/ Help] (inglês)
