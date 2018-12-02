@@ -41,5 +41,6 @@ Materiais sobre [[Acessibilidade]]
 ==Git==
 * WoMakersCode: [https://womakerscode.gitbook.io/desvendando-git-e-github/ Desvendando Git e Github] (português)
 * Udemy: [https://www.udemy.com/git-e-github-para-iniciantes/ Git e Github para iniciantes] (português)
+* Udacity: [https://br.udacity.com/course/how-to-use-git-and-github--ud775 Como Usar o Git e o GitHub] (inglês / legenda em português)
 
 Materiais sobre [[Git]]
