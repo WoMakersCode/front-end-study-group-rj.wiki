@@ -43,6 +43,7 @@ Outros materiais sobre [[Acessibilidade]]
 * Tableless: [https://tableless.com.br/categories/git/ Artigos sobre Git] (português)
 ** [https://tableless.com.br/tudo-que-voce-queria-saber-sobre-git-e-github-mas-tinha-vergonha-de-perguntar/ Tudo que você queria saber sobre Git e GitHub, mas tinha vergonha de perguntar] (português)
 * Roger Dudler: [http://rogerdudler.github.io/git-guide/index.pt_BR.html Git - Guia Prático] (português)
+* Raphael Fabeni: [http://www.raphaelfabeni.com.br/atualizando-seu-fork/ Atualizando seu fork] (português)
 
 Outros materiais sobre [[Git]]
 
