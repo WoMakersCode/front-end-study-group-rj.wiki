@@ -4,6 +4,8 @@ Aqui são listados alguns portais de publicação de artigos, bem como, artigos 
 * iMasters: [https://imasters.com.br/html Artigos sobre HTML] (português)
 * Medium: [https://medium.com/tag/html Artigos sobre HTML] (português / inglês)
 * Tableless: [https://tableless.com.br/categories/html Artigos sobre HTML] (português)
+* DevMedia:
+**[https://www.devmedia.com.br/html-semantico-conheca-os-elementos-semanticos-da-html5/38065 HTML Semântico: Conheça os elementos semânticos da HTML5] (português)
 
 Outros materiais sobre [[HTML]]
 
