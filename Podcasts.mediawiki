@@ -4,7 +4,7 @@ Aqui são listados alguns episódios de podcasts relacionados à front-end.
 * Hipsters (português)
 ** [https://hipsters.tech/css-cansei-de-ser-simples-hipsters-09/ #9 - CSS: Cansei de Ser Simples]
 
-Outros tipos de materiais sobre [[CSS]]
+Outros materiais sobre [[CSS]]
 
 ==JavaScript==
 * Hipsters (português)
@@ -20,12 +20,18 @@ Outros tipos de materiais sobre [[CSS]]
 ** [https://devnaestrada.com.br/2017/07/28/angular-js.html #115 - Vale a pena utilizar Angular?]
 ** [https://devnaestrada.com.br/2016/09/23/angular-vs-react.html AngularJS vs ReactJS feat CodeSchool]
 
-Outros tipos de materiais sobre [[JavaScript]]
+Outros materiais sobre [[JavaScript]]
 
 ==Acessibilidade==
 * Hipsters (português)
-** [https://hipsters.tech/acessibilidade-web-hipsters-21/ #21 - Acessibilidade web]
+** [https://hipsters.tech/acessibilidade-web-hipsters-21/ #21 - Acessibilidade Web]
 * PodProgramar (português)
 ** [https://podprogramar.com.br/podprogramar-20-tecnologias-assistivas/ #20 - Tecnologias Assistivas]
 
-Outros tipos de materiais sobre [[Acessibilidade]]
+Outros materiais sobre [[Acessibilidade]]
+
+==Organização e Produtividade==
+* Hipsters (português)
+** [https://hipsters.tech/mais-produtividade-hipsters-125/ #125 - Mais Produtividade]
+
+Outros materiais sobre [[Organização e Produtividade]]
