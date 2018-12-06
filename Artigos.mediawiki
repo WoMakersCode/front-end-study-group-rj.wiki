@@ -49,6 +49,10 @@ Outros materiais sobre [[Acessibilidade]]
 
 Outros materiais sobre [[Git]]
 
+==Organização e Produtividade==
+
+Outros materiais sobre [[Organização e Produtividade]]
+
 ==Front-end==
 * Medium: [https://medium.com/search?q=front-end Artigos sobre Front-end] (português / inglês)
 ** [https://medium.com/@a.cosmos/alguns-guias-de-estudo-front-end-especialmente-para-principiantes-bfa480aca526 Alguns guias de estudo Front-End (especialmente para principiantes!)] (português)
