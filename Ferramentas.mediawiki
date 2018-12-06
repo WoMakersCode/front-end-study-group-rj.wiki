@@ -13,5 +13,10 @@ Materiais sobre [[HTML]], [[CSS]] e [[JavaScript]]
 * '''Verificadores de Acessibilidade:'''
 ** Governo de Portugal: [http://www.acessibilidade.gov.pt/accessmonitor/ Access Monitor]
 
-
 Materiais sobre [[Acessibilidade]]
+
+==Organização e Produtividade==
+* [https://trello.com Trello]
+* [https://evernote.com/intl/pt-br/ Evernote]
+* [https://keep.google.com Google Keep]
+* [https://todoist.com/?lang=en Todoist]
