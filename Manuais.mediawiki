@@ -12,6 +12,7 @@ Outros materiais sobre [[HTML]]
 * W3C Schools: [https://www.w3schools.com/css CSS Tutorial] (inglês)
 * Escola W3: [http://www.escolaw3.com/tutoriais/css Tutorial CSS] (português)
 * Maujor: [https://www.maujor.com Site sobre CSS e Padrões Web] (português)
+* Origamid: [https://origamid.com/projetos/flexbox-guia-completo/ Guia Flexbox] (português)
 * Framework / Pré-processadores
 ** Bootstrap: [https://getbootstrap.com.br/docs Documentação do Bootstrap] (português)
 ** Sass: [https://sass-guidelin.es/pt/ Sass Guidelines] (português)
