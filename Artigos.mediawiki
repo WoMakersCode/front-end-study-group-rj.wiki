@@ -12,6 +12,7 @@ Outros materiais sobre [[HTML]]
 ==CSS==
 * iMasters: [https://imasters.com.br/css Artigos sobre CSS] (português)
 * Medium: [https://medium.com/tag/css Artigos sobre CSS] (português / inglês)
+** [https://medium.com/collabcode/pare-de-chutar-e-aprenda-as-propriedades-css-de-posicionamento-603154655121 Pare de chutar e aprenda as propriedades CSS de posicionamento] (português)
 * Tableless: [https://tableless.com.br/categories/css Artigos sobre CSS] (português)
 
 Outros tipos de materiais sobre [[CSS]]
